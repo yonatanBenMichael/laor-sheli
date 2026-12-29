@@ -4,158 +4,263 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>לאור שלי מיונתן</title>
-<meta name="description" content="לאור שלי מיונתן: זריחה קטנה ומכתב אחד, במקום אחד באינטרנט שהוא רק שלך.">
+<meta name="description" content="לאור שלי מיונתן: שנה וחצי של אהבה, במקום אחד באינטרנט שהוא רק שלך.">
 <meta name="robots" content="index, follow">
 <meta name="google-site-verification" content="blJJKzihf8L68CZMdu003NGKwSEjhaTkUsHd61jiedA">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:title" content="לאור שלי מיונתן">
-<meta property="og:description" content="זריחה קטנה ומכתב אחד.">
-<meta name="theme-color" content="#101a38">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23101a38'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ffc45e'/%3E%3C/svg%3E">
+<meta property="og:description" content="שנה וחצי של אהבה.">
+<meta name="theme-color" content="#3a0a1d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23e8476f' d='M12 21C5 15 2 11.5 2 7.8A5.3 5.3 0 0 1 12 5.5 5.3 5.3 0 0 1 22 7.8C22 11.5 19 15 12 21Z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;800&family=Gveret+Levin&display=swap">
 <style>
 :root {
-  --dawn: 0;
-  --day: 0;
-  --rise: 0;
-  --horizon: 70vh;
+  --wine: #3a0a1d;
+  --rose: #e8476f;
+  --blush: #ffdde1;
+  --glow: #ffd58a;
 }
 * { box-sizing: border-box; margin: 0; }
+html { background: var(--wine); }
 body {
-  background: #101a38;
-  color: #f7ecdc;
+  overflow-x: hidden;
+  color: var(--blush);
   font-family: "Frank Ruhl Libre", "David Libre", David, "Times New Roman", serif;
   font-size: 1.35rem;
   line-height: 1.65;
 }
-.scene { position: fixed; inset: 0; overflow: hidden; }
-.sky, .sea { position: absolute; inset-inline: 0; overflow: hidden; }
-.sky { top: 0; height: var(--horizon); background: linear-gradient(#0a1129, #1b2a55); }
-.sea { top: var(--horizon); bottom: 0; background: linear-gradient(#14204a, #080d20); }
-.sky::before, .sky::after, .sea::before, .sea::after { content: ""; position: absolute; inset: 0; }
-.sky::before { background: linear-gradient(#28305f, #74426b 60%, #d4694f); opacity: var(--dawn); }
-.sky::after { background: linear-gradient(#f5dcc0, #ffd79a 70%, #ffc474); opacity: var(--day); }
-.sea::before { background: linear-gradient(#8c4458, #2a2650); opacity: var(--dawn); }
-.sea::after { background: linear-gradient(#f3c795, #e9b98f); opacity: var(--day); }
-#stars { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; opacity: calc(1 - var(--dawn)); }
-.sun {
+.hand { font-family: "Gveret Levin", "Frank Ruhl Libre", cursive; font-weight: 400; }
+.opening { position: relative; height: 100vh; height: 100svh; min-height: 34rem; }
+#heart { position: absolute; inset: 0; width: 100%; height: 100%; }
+h1 {
   position: absolute;
-  z-index: 2;
-  top: 100%;
-  left: 50%;
-  width: min(46vw, 260px);
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: #ffc45e;
-  box-shadow: 0 0 90px 30px rgb(255 190 90 / .45);
-  transform: translate(-50%, calc(var(--rise) * -1%));
+  inset-inline: 0;
+  top: 44%;
+  transform: translateY(-50%);
+  text-align: center;
+  font-size: clamp(3.3rem, 15vw, 6.5rem);
+  font-weight: 800;
+  line-height: 1;
+  pointer-events: none;
 }
-.glint {
-  position: absolute;
-  z-index: 2;
-  top: 0;
-  left: 50%;
-  width: min(46vw, 260px);
-  height: 100%;
-  transform: translateX(-50%);
-  opacity: var(--dawn);
-  background: repeating-linear-gradient(transparent 0 9px, #ffc45e 9px 12px);
-  clip-path: polygon(0 0, 100% 0, 64% 100%, 36% 100%);
+h1 span { display: block; margin-top: .5rem; font-size: .5em; color: var(--glow); }
+.hint { position: absolute; inset-inline: 1.5rem; bottom: 7%; text-align: center; font-size: 1.2rem; }
+.time { padding: 5rem 1.5rem; background: var(--rose); color: #2b0514; text-align: center; }
+.time strong { display: block; font-size: clamp(3.2rem, 15vw, 7rem); font-weight: 800; line-height: 1.05; }
+.time p { max-width: 27rem; margin: 1.2rem auto 0; font-size: 1.5rem; font-weight: 500; line-height: 1.45; }
+.reasons { padding: 5.5rem 1.25rem; text-align: center; }
+h2 { font-size: clamp(2.2rem, 8vw, 3.4rem); font-weight: 800; line-height: 1.15; }
+.reasons > p { margin-top: .7rem; }
+.lights { display: grid; grid-template-columns: repeat(6, 1fr); gap: .5rem; max-width: 34rem; margin: 2.4rem auto 0; }
+.lights button { padding: .3rem; border: 0; border-radius: .8rem; background: none; cursor: pointer; }
+.lights svg { display: block; width: 100%; fill: #6d1c3a; stroke: #b34566; stroke-width: 1; transition: fill .3s, transform .3s; }
+.lights button:hover svg { transform: scale(1.1); }
+.lights .lit svg { fill: var(--glow); stroke: var(--glow); filter: drop-shadow(0 0 9px rgb(255 190 100 / .75)); }
+.lights .now svg { transform: scale(1.2); }
+.reasons #reason { display: grid; place-items: center; min-height: 8.5rem; max-width: 34rem; margin: 1.6rem auto 0; font-size: clamp(1.8rem, 6.5vw, 2.5rem); line-height: 1.3; color: #fff3e2; text-wrap: balance; }
+.count { font-size: 1.1rem; }
+.letter { padding: 5.5rem 1.5rem 6rem; background: var(--blush); color: var(--wine); }
+.letter div { max-width: 33rem; margin-inline: auto; }
+.letter p + p { margin-top: 1.2rem; }
+.letter .sign { margin-top: 2rem; font-size: 2.8rem; line-height: 1.15; color: #b3264a; }
+#love { margin-top: 2.2rem; padding: .7rem 1.6rem; border: 0; border-radius: 2rem; background: #b3264a; color: #fff3f0; font: inherit; font-size: 1.2rem; cursor: pointer; }
+#love:hover { background: #8f1c3a; }
+button:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.lights button:focus-visible { outline-color: var(--glow); }
+.flying {
+  position: fixed;
+  z-index: 3;
+  bottom: -60px;
+  fill: var(--rose);
+  stroke: var(--blush);
+  stroke-width: .6;
+  pointer-events: none;
+  animation: fly var(--time) ease-in var(--wait) both;
 }
-main { position: relative; }
-section { min-height: 100vh; padding: 14vh 1.5rem 8vh; display: grid; justify-items: center; align-content: start; }
-.inner { width: 100%; max-width: 33rem; }
-.opening, .thought { text-align: center; }
-h1 { font-weight: 800; font-size: clamp(3.6rem, 17vw, 8rem); line-height: 1; }
-h1 span { display: block; margin-top: 1.1rem; font-weight: 400; font-size: .36em; }
-.hint { margin-top: 3rem; font-size: 1.15rem; }
-.thought p { font-size: clamp(1.8rem, 6vw, 2.7rem); font-weight: 500; line-height: 1.35; text-wrap: balance; }
-.js .letter { color: #3a1c2c; }
-.letter p + p { margin-top: 1.1rem; }
-.sign { font-weight: 800; font-size: 1.7rem; line-height: 1.3; }
-button {
-  margin-top: 2rem;
-  padding: .6rem 1.4rem;
-  border: 0;
-  border-radius: 2rem;
-  background: #3a1c2c;
-  color: #ffe9c9;
-  font: inherit;
-  font-size: 1.15rem;
-  cursor: pointer;
+@keyframes fly {
+  from { transform: translate(0, 0) rotate(-12deg); opacity: 1; }
+  70% { opacity: 1; }
+  to { transform: translate(var(--drift), -105vh) rotate(14deg); opacity: 0; }
 }
-button:hover { background: #5a2c40; }
-button:focus-visible { outline: 3px solid #3a1c2c; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  .lights svg { transition: none; }
+}
 </style>
 </head>
 <body>
-<div class="scene" aria-hidden="true">
-  <div class="sky"><canvas id="stars"></canvas><div class="sun"></div></div>
-  <div class="sea"><div class="glint"></div></div>
-</div>
 <main>
   <section class="opening">
-    <div class="inner">
-      <h1>לאור שלי <span>מיונתן</span></h1>
-      <p class="hint">לגלול לאט. עוד רגע זורחת השמש.</p>
-    </div>
+    <canvas id="heart" aria-hidden="true"></canvas>
+    <h1>לאור שלי <span class="hand">מיונתן</span></h1>
+    <p class="hint">הלב הזה פועם בשבילך. לגעת בו מותר.</p>
   </section>
-  <section class="thought">
-    <div class="inner">
-      <p>יש אנשים שנכנסים לחדר, ומשהו בו נהיה בהיר יותר. לא סתם קוראים לך אור.</p>
-    </div>
+  <section class="time">
+    <strong>שנה וחצי</strong>
+    <p>18 חודשים שאנחנו ביחד, ואני מאוהב בך יותר מביום הראשון.</p>
+  </section>
+  <section class="reasons">
+    <h2>18 סיבות שאני אוהב אותך</h2>
+    <p>אחת לכל חודש. צריך רק להדליק את הלבבות.</p>
+    <div class="lights" id="lights"></div>
+    <p class="hand" id="reason" aria-live="polite">אפשר להתחיל מכל לב שבא לך.</p>
+    <p class="count" id="count">0 מתוך 18 דולקים</p>
   </section>
   <section class="letter">
-    <div class="inner">
+    <div>
+      <p>אור שלי,</p>
       <p>אם הגעת לכאן, כנראה חיפשת בגוגל ״לאור שלי מיונתן״. אני שמח שחיפשת.</p>
-      <p>רציתי שיהיה מקום אחד באינטרנט שהוא רק שלך. מקום קטן, עם זריחה שאפשר להפעיל מחדש בכל פעם שצריך קצת אור.</p>
-      <p class="sign">אוהב,<br>יונתן</p>
-      <button type="button" id="again">עוד זריחה אחת</button>
+      <p>כשאת נכנסת לחדר, משהו בו נהיה בהיר יותר. ככה זה כבר שנה וחצי, ולא סתם קוראים לך אור.</p>
+      <p>רציתי שיהיה לך מקום אחד באינטרנט שהוא רק שלך, שתוכלי לחזור אליו בכל פעם שבא לך להיזכר כמה אני אוהב אותך.</p>
+      <p>תודה על שנה וחצי. אני רוצה עוד הרבה כאלה.</p>
+      <p class="sign hand">אוהב אותך,<br>יונתן</p>
+      <button type="button" id="love">עוד קצת אהבה</button>
     </div>
   </section>
 </main>
 <script>
-const root = document.documentElement;
-root.classList.add("js");
-const [opening, thought, letter] = document.querySelectorAll(".inner");
+const reasons = [
+  "כי הבית שלי הוא איפה שאת.",
+  "כי הצחוק שלך מדבק.",
+  "כי גם יום רגיל איתך הוא יום טוב.",
+  "כי את הראשונה שאני רוצה לספר לה הכול.",
+  "כי השם שלך מתאים לך בול.",
+  "כי איתך אני הכי אני.",
+  "כי כשאת מחייכת, אני שוכח מה רציתי להגיד.",
+  "כי חיבוק שלך מסדר כמעט כל דבר.",
+  "כי את מאמינה בי גם כשאני לא.",
+  "כי נעים לי אפילו לשתוק איתך.",
+  "כי את יפה גם כשאת בטוחה שלא.",
+  "כי הודעה אחת ממך משפרת לי את היום.",
+  "כי אני אוהב לשמוע מה את חושבת.",
+  "כי את מצחיקה אותי ברגע הכי לא מתאים.",
+  "כי אכפת לך מאנשים באמת.",
+  "כי אני מתגעגע אלייך עוד לפני שהלכת.",
+  "כי עברה שנה וחצי, ואני עדיין מתרגש לראות אותך.",
+  "כי את האור שלי."
+];
+const heartPath = '<path d="M12 21C5 15 2 11.5 2 7.8A5.3 5.3 0 0 1 12 5.5 5.3 5.3 0 0 1 22 7.8C22 11.5 19 15 12 21Z"/>';
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const ramp = (value, from, to) => Math.min(1, Math.max(0, (value - from) / (to - from)));
+const lights = document.getElementById("lights");
+const reasonText = document.getElementById("reason");
+const count = document.getElementById("count");
 
-function update() {
-  const q = scrollY / innerHeight;
-  root.style.setProperty("--dawn", ramp(q, 0.05, 0.85));
-  root.style.setProperty("--day", ramp(q, 1.2, 1.6));
-  root.style.setProperty("--rise", ramp(q, 0.1, 1) * 55 + ramp(q, 1, 1.9) * 75);
-  opening.style.opacity = 1 - ramp(q, 0.15, 0.5);
-  thought.style.opacity = ramp(q, 0.5, 0.8) - ramp(q, 1.12, 1.35);
-  letter.style.opacity = ramp(q, 1.45, 1.75);
+reasons.forEach((reason, i) => {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.setAttribute("aria-label", `לב ${i + 1}`);
+  button.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${heartPath}</svg>`;
+  button.addEventListener("click", () => {
+    const isNew = !button.classList.contains("lit");
+    lights.querySelector(".now")?.classList.remove("now");
+    button.classList.add("lit", "now");
+    reasonText.textContent = reason;
+    const lit = lights.querySelectorAll(".lit").length;
+    count.textContent = lit === 18 ? "כל הלבבות דולקים. בדיוק ככה את מאירה לי." : `${lit} מתוך 18 דולקים`;
+    if (isNew && lit === 18) sendHearts(36);
+  });
+  lights.append(button);
+});
+
+function sendHearts(amount) {
+  for (let i = 0; i < amount; i++) {
+    const holder = document.createElement("div");
+    holder.innerHTML = `<svg class="flying" viewBox="0 0 24 24" aria-hidden="true">${heartPath}</svg>`;
+    const heart = holder.firstChild;
+    heart.style.width = 22 + Math.random() * 34 + "px";
+    heart.style.left = 3 + Math.random() * 86 + "%";
+    heart.style.setProperty("--time", 3.5 + Math.random() * 2.5 + "s");
+    heart.style.setProperty("--wait", i * 0.08 + "s");
+    heart.style.setProperty("--drift", Math.random() * 80 - 40 + "px");
+    heart.addEventListener("animationend", () => heart.remove());
+    document.body.append(heart);
+  }
+}
+document.getElementById("love").addEventListener("click", () => sendHearts(18));
+
+const canvas = document.getElementById("heart");
+const context = canvas.getContext("2d");
+const colors = ["#e8476f", "#ff8fa6", "#ffdde1", "#ffd58a"];
+const touch = { x: -9999, y: -9999 };
+let width, height, unit, visible = true;
+const dots = Array.from({ length: 620 }, () => {
+  const angle = Math.random() * Math.PI * 2;
+  const depth = 0.84 + Math.random() * 0.2;
+  return {
+    homeX: 16 * Math.sin(angle) ** 3 * depth,
+    homeY: -(13 * Math.cos(angle) - 5 * Math.cos(2 * angle) - 2 * Math.cos(3 * angle) - Math.cos(4 * angle)) * depth,
+    x: (Math.random() - 0.5) * 60,
+    y: (Math.random() - 0.5) * 60,
+    size: 0.8 + Math.random() * 2,
+    speed: 0.03 + Math.random() * 0.04,
+    color: colors[Math.floor(Math.random() * colors.length)]
+  };
+});
+
+function resize() {
+  const ratio = devicePixelRatio || 1;
+  width = canvas.clientWidth;
+  height = canvas.clientHeight;
+  canvas.width = width * ratio;
+  canvas.height = height * ratio;
+  context.setTransform(ratio, 0, 0, ratio, 0, 0);
+  unit = Math.min(width * 0.94 / 34, height * 0.74 / 30);
+  if (calm) draw(0);
 }
 
-function drawStars() {
-  const canvas = document.getElementById("stars");
-  const ratio = devicePixelRatio || 1;
-  canvas.width = canvas.clientWidth * ratio;
-  canvas.height = canvas.clientHeight * ratio;
-  const context = canvas.getContext("2d");
-  context.fillStyle = "#f7ecdc";
-  for (let i = 0; i < 130; i++) {
-    context.globalAlpha = 0.25 + Math.random() * 0.6;
+function draw(now) {
+  const phase = (now / 1100) % 1;
+  const beat = calm ? 1 : 1 + 0.045 * Math.exp(-(((phase - 0.12) / 0.06) ** 2)) + 0.03 * Math.exp(-(((phase - 0.34) / 0.07) ** 2));
+  context.clearRect(0, 0, width, height);
+  for (const dot of dots) {
+    if (calm) {
+      dot.x = dot.homeX;
+      dot.y = dot.homeY;
+    }
+    dot.x += (dot.homeX - dot.x) * dot.speed;
+    dot.y += (dot.homeY - dot.y) * dot.speed;
+    let px = width / 2 + dot.x * unit * beat;
+    let py = height * 0.45 + dot.y * unit * beat;
+    const dx = px - touch.x;
+    const dy = py - touch.y;
+    const distance = Math.hypot(dx, dy) || 1;
+    if (distance < 80) {
+      const push = (80 - distance) * 0.12 / unit;
+      dot.x += dx / distance * push;
+      dot.y += dy / distance * push;
+    }
+    context.fillStyle = dot.color;
     context.beginPath();
-    context.arc(Math.random() * canvas.width, Math.random() * canvas.height, (0.4 + Math.random()) * ratio, 0, Math.PI * 2);
+    context.arc(px, py, dot.size, 0, Math.PI * 2);
     context.fill();
   }
 }
 
-document.getElementById("again").addEventListener("click", () => {
-  scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" });
+function loop(now) {
+  if (visible) draw(now);
+  requestAnimationFrame(loop);
+}
+
+const opening = document.querySelector(".opening");
+opening.addEventListener("pointermove", (event) => {
+  const box = canvas.getBoundingClientRect();
+  touch.x = event.clientX - box.left;
+  touch.y = event.clientY - box.top;
 });
-addEventListener("scroll", update, { passive: true });
-addEventListener("resize", () => { drawStars(); update(); });
-drawStars();
-update();
+opening.addEventListener("pointerdown", () => sendHearts(6));
+["pointerleave", "pointerup", "pointercancel"].forEach((name) => {
+  opening.addEventListener(name, () => {
+    touch.x = touch.y = -9999;
+  });
+});
+new IntersectionObserver(([entry]) => {
+  visible = entry.isIntersecting;
+}).observe(canvas);
+addEventListener("resize", resize);
+resize();
+if (!calm) requestAnimationFrame(loop);
 </script>
 </body>
 </html>
